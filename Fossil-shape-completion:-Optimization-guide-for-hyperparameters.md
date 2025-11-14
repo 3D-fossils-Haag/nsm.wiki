@@ -97,7 +97,7 @@ Phase 2: `3000–10000`
 
 | Desired Outcome        | What to Adjust                               | Phase   |
 |------------------------|-----------------------------------------------|---------|
-| More global deviation  | Increase LR, decrease reg, loosen clamp       | Phase 1 |
+| More deviation from mean  | Increase LR, decrease reg, loosen clamp       | Phase 1 |
 | More local detail      | Decrease LR, increase reg, tighten clamp      | Phase 2 |
 | Fewer holes            | Increase non-zero SDF %, increase eps         | Phase 1 |
 | Smoother surface       | Decrease LR, increase reg, more SDF=0 samples | Phase 2 |
