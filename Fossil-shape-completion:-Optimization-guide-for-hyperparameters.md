@@ -80,7 +80,7 @@ Typical:  `0.2 - 0.3`
  
 Far episilon (far_eps):  
 samples points ± eps distance from surface to generate some non-zero SDF's for more stable convergence, but are far from surface (regularization; refine global optimum)   
-Typical:  `0.05 - 0.1`
+Typical:  `0.02 - 0.07`
 
 Fraction far samples (fraction_far):  
 what percentage of points to sample that have non-zero SDF's but are far from the surface 
