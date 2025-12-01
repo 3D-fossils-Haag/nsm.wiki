@@ -22,7 +22,7 @@ This wiki provides comprehensive documentation for understanding, training, and 
 🦴  **Use Cases**
 
 1. Shape Completion   
-Fill in missing parts of an incomplete vertebrae - predict missing structures of a missing vertebrae by sampling points on intact surfaces
+Fill in missing parts of an incomplete vertebrae - predict missing structures of a missing vertebrae by sampling points on intact surfaces. Guide to hyperparameters used for shape completion [here](https://github.com/aubricot/nsm/wiki/Fossil-shape-completion:-Optimization-guide-for-hyperparameters).
 
 2. Classification   
 Classify an unknown vertebrae - predict the species and spinal position (Example: Tupinambis teguixin C3) based on the top 5 closest matches from our training dataset
