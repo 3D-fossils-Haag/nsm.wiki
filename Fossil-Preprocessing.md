@@ -11,6 +11,9 @@ Open the 3D Slicer application on your computer.
 ## Step 2 — Load Fossil Mesh
 
 Use the **Data Module** to load your fossil mesh into 3D Slicer.
+<p align="center">
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/1.png" width = 600>
+</p>
 
 ---
 
@@ -36,7 +39,7 @@ Go to the **Surface Toolbox** and configure the following parameters, then click
 | Extract Largest Component | ✓ |
 
 <p align="center">
-<img src="images/1.png" width = 600>
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/2.png" width = 600>
 </p>
 
 ---
@@ -47,13 +50,23 @@ Return to the **Data Module**:
 
 1. **Right-click** the smoothed output mesh
    - Select **"Convert model to segmentation node"**
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/3.png" width = 600>
+</p>
+
 2. **Right-click** on the segment
    - Select **"Export visible segments to binary labelmap"**
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/4.png" width = 600>
+</p>
+
 3. Toggle visibility so only the segmentation and label map nodes are visible
    - Click the 👁️ eyeball icon on your smoothed mesh to turn off its visibility
 
 <p align="center">
-<img src="images/2.png" width = 600>
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/5.png" width = 600>
 </p>
 
 ---
@@ -68,7 +81,7 @@ Go to the **Segment Editor** module:
 2. Adjust the 3D Slicer view to **"Conventional"** so you can see your mesh and 3 slices through the binary labelmap volume (XY, XZ, ZY)
 
 <p align="center">
-<img src="images/3.png" width = 600>
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/6.png" width = 600>
 </p>
 
 ### Step 5c — Check and Fill Holes
@@ -78,6 +91,10 @@ Go to the **Segment Editor** module:
 **i.** Scroll through the slice views and rotate the model view:
    - Ensure that you have **no holes**
    - If you find holes, proceed to the **Smoothing tool**
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/7.png" width = 600>
+</p>
 
 **ii–iii.** In the **Smoothing tool**, use the settings below and click **Apply**. Adjust until all holes are filled:
 
@@ -89,7 +106,7 @@ Go to the **Segment Editor** module:
 > 💡 The value for kernel size depends on the resolution of your mesh. Look at the pixel value and choose based on the hole size you observe. **10–20 pixels** is a good starting point before increasing.
 
 <p align="center">
-<img src="images/4.png" width = 600>
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/8.png" width = 600>
 </p>
 
 ### Step 5d — Hollow the Mesh
@@ -104,7 +121,7 @@ After all holes are filled, make the mesh hollow. Go to the **Hollow tool** and 
 > 💡 The value for shell thickness depends on the resolution of your mesh. Choose a thickness to reach a value of **3×3×3 pixels**.
 
 <p align="center">
-<img src="images/5.png" width = 600>
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/9.png" width = 600>
 </p>
 
 ### Step 5e — Change Segment Color
@@ -131,7 +148,7 @@ Use a combination of the **Scissors** and **Eraser** tools:
 | Modify other segments | Overwrite all |
 
 <p align="center">
-<img src="images/6.png" width = 600>
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/10.png" width = 600>
 </p>
 
 **Eraser Tool:**
@@ -147,7 +164,7 @@ Use a combination of the **Scissors** and **Eraser** tools:
 | Modify other segments | Overwrite all |
 
 <p align="center">
-<img src="images/7.png" width = 600>
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/11.png" width = 600>
 </p>
 
 ### Step 5g — Islands Tool
@@ -163,7 +180,7 @@ After you are satisfied with your hollow mesh containing only intact regions, go
 | Modify other segments | Overwrite all |
 
 <p align="center">
-<img src="images/8.png" width = 600>
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/12.png" width = 600>
 </p>
 
 ---
@@ -173,12 +190,22 @@ After you are satisfied with your hollow mesh containing only intact regions, go
 Return to the **Data Module**:
 
 1. **Rename** the segment you just edited → `your_model_smooth_hollow`
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/13.png" width = 600>
+</p>
+
 2. **Right-click** on the segment → **Export visible segments to models**
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/14.png" width = 600>
+</p>
+
 3. **Right-click** on the created model → **Export to file**
    - Specify your desired directory
 
 <p align="center">
-<img src="images/9.png" width = 600>
+<img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/15.png" width = 600>
 </p>
 
 ---
