@@ -40,8 +40,9 @@ PCA, t‑SNE, UMAP, Isomap, visualization examples (video and grid generation), 
 -   Training from scratch
 -   Fine‑tuning on a new specimen set
 -   Generating meshes from random latent samples
--   Projecting landmarks onto generated meshes
--   Shape completion for partial vertebra specimens (ex: fossils)
--   Classification (species and spinal position) for unknown vertebra specimens (ex: fossils)
+-   Projecting landmarks onto generated meshes ([link](https://github.com/3D-fossils-Haag/nsm/blob/main/interpolate_landmarks.ipynb))
+-   Preprocess a fossil specimen for inference ([link](https://github.com/3D-fossils-Haag/nsm/wiki/Fossil-Preprocessing))
+-   Shape completion for partial vertebra specimens (ex: fossils; [link](https://github.com/3D-fossils-Haag/nsm/blob/main/demos/shape_completion_demo.ipynb))
+-   Classification (species and spinal position) for unknown vertebra specimens (ex: fossils; [link](https://github.com/3D-fossils-Haag/nsm/blob/main/demos/classification_demo.ipynb))
 
 ------------------------------------------------------------------------
