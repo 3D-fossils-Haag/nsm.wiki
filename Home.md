@@ -8,13 +8,14 @@ This wiki provides comprehensive documentation for understanding, training, and 
 -   Overview: High-level introduction to the project goals and
     architecture.
 -   Installation: Step‑by‑step instructions for setting up the
-    environment.
+    environment ([link](https://github.com/3D-fossils-Haag/nsm#installation).
 -   Data Preparation: How to format and preprocess input meshes and
-    landmarks.
+    landmarks for training. Use ATLAS in 3D Slicer to align and scale your input data ([NSM specific tutorial](); [ATLAS tutorial](https://github.com/agporto/ATLAS/tree/main/tutorial)).
 -   Training Guide: Explanation of training stages, hyperparameters, and
-    troubleshooting.
+    troubleshooting ([link](https://github.com/3D-fossils-Haag/nsm#training).
 -   Evaluation: Metrics, mesh quality checks, and tips for debugging
     failing outputs.
+-   Inference: How to format and preprocess input fossils for inference ([link](https://github.com/3D-fossils-Haag/nsm/wiki/Fossil-Preprocessing)). 
 -   Use cases: Shape completion (broken specimens), Classification (species and vertebral position), Landmark transfer, Latent space exploration
 
 
@@ -39,7 +40,7 @@ PCA, t‑SNE, UMAP, Isomap, visualization examples (video and grid generation), 
 
 -   Training from scratch
 -   Fine‑tuning on a new specimen set
--   Generating meshes from random latent samples
+-   Generating meshes from random latent samples ([link](https://github.com/3D-fossils-Haag/nsm#create-meshes))
 -   Projecting landmarks onto generated meshes ([link](https://github.com/3D-fossils-Haag/nsm/blob/main/interpolate_landmarks.ipynb))
 -   Preprocess a fossil specimen for inference ([link](https://github.com/3D-fossils-Haag/nsm/wiki/Fossil-Preprocessing))
 -   Shape completion for partial vertebra specimens (ex: fossils; [link](https://github.com/3D-fossils-Haag/nsm/blob/main/demos/shape_completion_demo.ipynb))
