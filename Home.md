@@ -22,7 +22,7 @@ This wiki provides comprehensive documentation for understanding, training, and 
 🦴  **Use Cases**
 
 1. Shape Completion   
-Fill in missing parts of an incomplete vertebrae - predict missing structures of a missing vertebrae by sampling points on intact surfaces. Guide to hyperparameters used for shape completion [here](https://github.com/aubricot/nsm/wiki/Fossil-shape-completion:-Optimization-guide-for-hyperparameters).
+Fill in missing parts of an incomplete vertebrae - predict missing structures of a missing vertebrae by sampling points on intact surfaces. 
 
 2. Classification   
 Classify an unknown vertebrae - predict the species and spinal position (Example: Tupinambis teguixin C3) based on the top 5 closest matches from our training dataset
@@ -38,7 +38,7 @@ PCA, t‑SNE, UMAP, Isomap, visualization examples (video and grid generation), 
 🔮  **Example Workflows**
 
 -   Training from scratch
--   Fine‑tuning on a new specimen set
+-   Fine‑tuning optimization hyperparameters for a new specimen set ([link](https://github.com/aubricot/nsm/wiki/Fossil-shape-completion:-Optimization-guide-for-hyperparameters)).
 -   Generating meshes from random latent samples ([link](https://github.com/3D-fossils-Haag/nsm#create-meshes))
 -   Projecting landmarks onto generated meshes ([link](https://github.com/3D-fossils-Haag/nsm/blob/main/interpolate_landmarks.ipynb))
 -   Preprocess a fossil specimen for inference ([link](https://github.com/3D-fossils-Haag/nsm/wiki/Fossil-Preprocessing))
