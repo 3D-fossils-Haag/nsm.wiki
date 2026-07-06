@@ -8,13 +8,12 @@ This wiki provides comprehensive documentation for understanding, training, and 
 -   Overview: High-level introduction to the project goals and
     architecture.
 -   Installation: Step‑by‑step instructions for setting up the
-    environment ([link](https://github.com/3D-fossils-Haag/nsm#installation).
+    environment ([link](https://github.com/3D-fossils-Haag/nsm#installation)).
 -   Data Preparation: How to format and preprocess input meshes and
     landmarks for training. Use ATLAS in 3D Slicer to align and scale your input data ([NSM specific tutorial](https://github.com/3D-fossils-Haag/nsm/wiki/Preprocess-data-to-train-NSM); [ATLAS tutorial](https://github.com/agporto/ATLAS/tree/main/tutorial)).
 -   Training Guide: Explanation of training stages, hyperparameters, and
-    troubleshooting ([link](https://github.com/3D-fossils-Haag/nsm#training).
--   Evaluation: Metrics, mesh quality checks, and tips for debugging
-    failing outputs.
+    troubleshooting ([link](https://github.com/3D-fossils-Haag/nsm#training)).
+-   Evaluation: For classification, run [classify_vertebrae.py](https://github.com/3D-fossils-Haag/nsm/blob/main/classify_vertebrae.py) for Train/Val/Test images and inspect csv for accuracy. For shape completion, follow directions [here](https://github.com/3D-fossils-Haag/nsm/wiki/Evaluation:-shape-completion-using-synthetically-fragmented-meshes).
 -   Inference: How to format and preprocess input fossils for inference ([link](https://github.com/3D-fossils-Haag/nsm/wiki/Fossil-Preprocessing)). 
 -   Use cases: Shape completion (broken specimens), Classification (species and vertebral position), Landmark transfer, Latent space exploration
 
