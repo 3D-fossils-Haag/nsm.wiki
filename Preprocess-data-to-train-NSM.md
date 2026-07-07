@@ -81,7 +81,7 @@ The generated folders contain:
 
 ## Step 4 — Update the Surface Toolbox Module
 
-Before batch processing, update **Surface Toolbox** to support batch execution using [code here](https://github.com/3D-fossils-Haag/nsm/blob/main/ATLAS/SurfaceToolbox.py)..
+Before batch processing, update **Surface Toolbox** to support batch execution using [code here](https://github.com/3D-fossils-Haag/nsm/blob/main/SurfaceToolbox.py).
 
 1. Open **Surface Toolbox**
 2. Click **Reload & Test → Edit**
