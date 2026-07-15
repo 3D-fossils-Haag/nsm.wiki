@@ -46,6 +46,7 @@ Configure the following parameters:
 | Sampling radius (% of diagonal) | `4` |
 | Expected points | `2000–4000` |
 | Output directory | `atlas_out/` |
+Adjust `Sampling Radius` and press `Preview Point Count` until the count is between 2000-4000. Higher point counts will be more precise, but computationally intensive. Adjust according to your needs and hardware.
 
 Click **Create Atlas from Inputs**, then click **Run**.
 
