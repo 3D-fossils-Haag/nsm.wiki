@@ -106,6 +106,7 @@ Run **Batch Processing** using **Surface Toolbox**.
 | Iterations | 50 |
 | Pass band | 0.1 |
 | Boundary smoothing | True |
+| Fill Holes | 330 |
 | Extract Largest Component | ✓ |
 
 Click **Run Batch**.
