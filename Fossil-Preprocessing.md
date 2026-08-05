@@ -208,8 +208,18 @@ Return to the **Data Module**:
 <img src="https://raw.githubusercontent.com/3D-fossils-Haag/nsm/main/images/15.png" width = 600>
 </p>
 
+## Step 7 — Align the mesh to your train dataset atlas
+
+Open VS Code or your preferred editor:
+1. Open [align_model_to_ssm.py](https://github.com/3D-fossils-Haag/nsm/blob/main/align_model_to_ssm.py).
+2. Adjust input and output directories to align and scale the fossil to the same atlas used for preparing the training data (lines 84-105). 
+3. Run the script. 
+```
+python align_model_to_ssm.py
+```
+
 ---
 
 ## 🎉 Complete!
 
-Your fossil is now ready for inference using NSM. Proceed to the **Fossil NSM Module for Shape Completion**.
+Your fossil is now ready for inference using NSM. Proceed to the **Fossil NSM Module for Shape Completion**. 
