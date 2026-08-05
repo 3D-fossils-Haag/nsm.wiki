@@ -25,6 +25,9 @@ landmarks/
     specimen01.mrk.json
     specimen02.mrk.json
 ```
+**Notes** 
+1) Landmarks are used for aligning and scaling models before training. Although NSM has built-in align and scale functions, for complex morphologies, we found performance gains from landmark-based aligning and scaling.   
+2) These steps assume all training meshes have landmarks applied. If only some of your meshes have landmarks, use MorphoWeave in 3D Slicer ([MorphoWeave Tutorial](https://github.com/agporto/SlicerMorphoWeave/tree/main/tutorial)) to automate the rest, then return to this tutorial. 
 
 ---
 
@@ -33,7 +36,7 @@ landmarks/
 Open **3D Slicer** and navigate to:
 
 ```
-ATLAS → BUILDER
+MORPHOWEAVE → BUILDER
 ```
 
 Configure the following parameters:
@@ -56,7 +59,7 @@ Click **Create Atlas from Inputs**, then click **Run**.
 
 ---
 
-## Step 3 — Verify Atlas Outputs
+## Step 3 — Verify MorphoWeave Outputs
 
 After the atlas finishes, the output directory will contain a timestamped folder similar to:
 
