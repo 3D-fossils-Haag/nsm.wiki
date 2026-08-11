@@ -2,20 +2,20 @@
 
 ---
 
-## Step 1 — Load Atlas
-Note: if it is your first time using ATLAS in 3D Slicer, please follow the tutorial [here](https://github.com/agporto/ATLAS/tree/main/tutorial) to familiarize yourself. 
+## Step 1 — Load MorphoWeave in 3D Slicer
+Note: if it is your first time using MorphoWeave in 3D Slicer, please follow the tutorial [here](https://github.com/agporto/SlicerMorphoWeave/tree/main/tutorial) to familiarize yourself. 
 
 Open **3D Slicer** and navigate to:
 
 ```
-ATLAS → Database
+MorphoWeave → Database
 ```
 
 Configure the following parameters:
 
 | Parameter | Value |
 |---|---|
-| Location | Folder containing the ATLAS outputs |
+| Location | Folder containing the MorphoWeave outputs |
 
 Click **Load Selected**.
 
@@ -35,7 +35,7 @@ Verify that:
 Navigate to:
 
 ```
-ATLAS → Segmentation
+MorphoWeave → Segmentation
 ```
 
 Configure the following parameters:
@@ -55,7 +55,7 @@ Configure the following parameters:
 Navigate to:
 
 ```
-ATLAS → Shape Completion
+MorphoWeave → Shape Completion
 ```
 
 Configure the following parameters:
@@ -99,13 +99,15 @@ This converts the generated mesh segments into partial meshes for evaluation.
 
 ## Step 5 — Evaluate Shape Completion
 
-Use the generated partial meshes as input to [shape_completion_finetune.py](https://github.com/3D-fossils-Haag/nsm/blob/main/shape_completion_finetune.py):
+Use the generated partial meshes as input to [shape_completion_grid_search.py](https://github.com/3D-fossils-Haag/nsm/blob/main/shape_completion_grid_search.py):
 
 ```text
-python shape_completion_finetune.py
+python shape_completion_grid_search.py
 ```
 
-This script evaluates shape completion performance using the fragmented dataset.
+This script evaluates shape completion performance using the fragmented dataset vs ground truth intact meshes. First, it does a grid search with `N_TRIALS` for `N_TRIAL_INF` specimens. After determining a config with the best reconstruction parameters (based on chamfer distance), a final round of inference on `N_FINAL_INF` specimens is done to calculate a final chamfer score.
+
+Note: Due to the number of meshes reconstructed, this script can take several hours to days to run. It is recommended to try everything out with a small folder of ~10 meshes before using the whole dataset.
 
 ---
 
