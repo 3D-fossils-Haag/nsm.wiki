@@ -87,7 +87,7 @@ Open a terminal in the **NSM** Conda environment and run [create_partial_meshes.
 ```bash
 cd ~/NSM/nsm
 
-CUDA_VISIBLE_DEVICES=1 python create_partial_meshes.py \
+python create_partial_meshes.py \
     vertebrae_meshes \
     run_v56/shape_completion/meshes/segments \
     run_v56/shape_completion/meshes/partial_meshes
@@ -97,17 +97,32 @@ This converts the generated mesh segments into partial meshes for evaluation.
 
 ---
 
-## Step 5 — Evaluate Shape Completion
+## Step 5 — Evaluate Shape Completion - use a grid search to determine parameters that produce the best reconstructed shapes
 
 Use the generated partial meshes as input to [shape_completion_grid_search.py](https://github.com/3D-fossils-Haag/nsm/blob/main/shape_completion_grid_search.py):
 
-```text
+```bash
 python shape_completion_grid_search.py
 ```
 
 This script evaluates shape completion performance using the fragmented dataset vs ground truth intact meshes. First, it does a grid search with `N_TRIALS` for `N_TRIAL_INF` specimens. After determining a config with the best reconstruction parameters (based on chamfer distance), a final round of inference on `N_FINAL_INF` specimens is done to calculate a final chamfer score.
 
+Update file paths and parameter values where you see "TO DO" in the script.
+
 Note: Due to the number of meshes reconstructed, this script can take several hours to days to run. It is recommended to try everything out with a small folder of ~10 meshes before using the whole dataset.
+
+---
+
+## Step 5b — Evaluate Shape Completion - Use the best parameter set from 5a to get stats for train/val/test splits
+Use the best config generated in 5a as input to [shape_completion_eval.py](https://github.com/3D-fossils-Haag/nsm/blob/main/shape_completion_eval.py):
+
+```bash
+python shape_completion_eval.py
+```
+
+This script uses the best reconstruction parameters determined in 5a to calculate chamfer scores for train/val/test data to be used for model benchmarking.
+
+Update file paths and parameter values where you see "TO DO" in the script.
 
 ---
 
